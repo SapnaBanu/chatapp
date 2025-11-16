@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "649344624172",
+    "project_id": "rassel-2e78d",
+    "storage_bucket": "rassel-2e78d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649344624172:android:192cd2bd56429092279389",
+        "android_client_info": {
+          "package_name": "com.example.rassel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC16_0wxBL-KiH99ixO8F1QiJ0FXa4HpAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
